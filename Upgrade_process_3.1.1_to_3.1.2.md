@@ -2,7 +2,7 @@ Testing Scenarios
 
 # GLuu server 3.1.1 has
 
-1 passport social configuration 
+. 1 passport social configuration 
 2 one Trust Relationship 
 3 one OpenID client 
 4 Inbound saml demo Application 
