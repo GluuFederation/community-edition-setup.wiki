@@ -17,7 +17,7 @@
 |CentOS7|||
 |RHEL6|||
 |RHEL7|||
-|Ubuntu16.04|||
+|Ubuntu16.04|[3.1.2](https://repo.gluu.org/ubuntu/pool/main/xenial-devel/gluu-server-ext-3.1.2_1-1~Ub16.04+xenial_all.deb)||
 |Debian8|[3.1.2](https://repo.gluu.org/debian/pool/main/testing/gluu-server-ext-3.1.2_1-1~Db8+jessie_all.deb)||
 |Ubuntu14.04|[3.1.2](https://repo.gluu.org/ubuntu/pool/main/trusty-devel/gluu-server-ext-3.1.2_1-19~Ub14.04+trusty_all.deb)||
 |CentOS6|[3.1.2](https://repo.gluu.org/centos/testing/gluu-server-ext-3.1.2-1-12.centos6.noarch.rpm)||
