@@ -12,12 +12,12 @@
 
 ## Gluu Server Ext Releases
 
-|OS|2.4.4|2.4.4.2|2.4-SP|3.0.1|3.0.2|3.0-SP|3.1.0|3.1.0-SP|3.1.1|3.1.2|3.1.3|
+|OS|3.1.2|3.1.3|
 |--|-----|-------|------|-----|-----|------|-----|--------|-----|-----|-----|
-|CentOS7||||||||||||
-|RHEL6||||||||||||
-|RHEL7||||||||||||
-|Ubuntu16.04||||||||||||
-|Debian8||||||||||||
-|Ubuntu14.04||||||||||[3.1.2](https://repo.gluu.org/ubuntu/pool/main/trusty-devel/gluu-server-ext-3.1.2_1-19~Ub14.04+trusty_all.deb)||
-|CentOS6||||||||||[3.1.2](https://repo.gluu.org/centos/testing/gluu-server-ext-3.1.2-1-12.centos6.noarch.rpm)||
+|CentOS7|||
+|RHEL6|||
+|RHEL7|||
+|Ubuntu16.04|||
+|Debian8|||
+|Ubuntu14.04|[3.1.2](https://repo.gluu.org/ubuntu/pool/main/trusty-devel/gluu-server-ext-3.1.2_1-19~Ub14.04+trusty_all.deb)||
+|CentOS6|[3.1.2](https://repo.gluu.org/centos/testing/gluu-server-ext-3.1.2-1-12.centos6.noarch.rpm)||
