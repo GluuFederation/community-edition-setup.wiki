@@ -10,8 +10,7 @@
     ],
     - “legacyDynamicRegistrationScopeParam”: false,
     - “useCacheForAllImplicitFlowObjects”:false
-    - Add new userCertificate atribute metadata.
-    - Fix some attributes type: string –> boolean/generalizedTime/binary (emailVerified, phoneNumberVerified, updatedAt, 
-    picture).
-    - Add missing oxAuthClainname: member_of to inum: %(inumOrg)s!0005!D2E0
-    - backup/update war files.
+1) Add new userCertificate atribute metadata.
+1) Fix some attributes type: string –> boolean/generalizedTime/binary (emailVerified, phoneNumberVerified, updatedAt, picture).
+1) Add missing oxAuthClainname: member_of to inum: %(inumOrg)s!0005!D2E0
+1) Backup/update war files.
