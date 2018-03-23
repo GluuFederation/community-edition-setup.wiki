@@ -9,7 +9,7 @@
     - “useCacheForAllImplicitFlowObjects”:false,
     - "umaGrantAccessIfNoPolicies":true,
 3. Add new userCertificate atribute metadata.
-4. Fix some attributes type: string –> boolean/generalizedTime/binary (emailVerified, phoneNumberVerified, updatedAt, picture).
+4. Fix some attributes type: string –> boolean/generalizedTime/binary (emailVerified, phoneNumberVerified, updatedAt, picture). For both oxTrustMetaVersion and oxTrustExternalId change equality and substr to caseExactMatch and caseExactSubStringsMatch
 5. Add missing oxAuthClainname: member_of to inum: %(inumOrg)s!0005!D2E0
 6. Change RDN in all records:
 ```
