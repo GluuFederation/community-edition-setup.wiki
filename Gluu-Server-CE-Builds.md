@@ -15,10 +15,10 @@
 
 |OS|3.1.3|3.1.2|
 |--|-----|-------|
-|CentOS7||[3.1.2](https://repo.gluu.org/centos/7/gluu-server-ext-3.1.2-1-2.centos7.noarch.rpm)|
-|RHEL6||[3.1.2](https://repo.gluu.org/rhel/testing/gluu-server-ext-3.1.2-1-1.rhel6.noarch.rpm)|
-|RHEL7||[3.1.2](https://repo.gluu.org/rhel/7/gluu-server-ext-3.1.2-1-2.rhel7.noarch.rpm)|
+|CentOS7||[3.1.2](https://repo.gluu.org/centos/7/gluu-server-ext-3.1.2-1-3.centos7.noarch.rpm)|
+|RHEL6||[3.1.2](https://repo.gluu.org/rhel/testing/gluu-server-ext-3.1.2-1-2.rhel6.noarch.rpm)|
+|RHEL7||[3.1.2](https://repo.gluu.org/rhel/7/gluu-server-ext-3.1.2-1-3.rhel7.noarch.rpm)|
 |Ubuntu16.04||[3.1.2](https://repo.gluu.org/ubuntu/pool/main/xenial-devel/gluu-server-ext-3.1.2_1-3~Ub16.04+xenial_all.deb)|
-|Debian8||[3.1.2](https://repo.gluu.org/debian/pool/main/testing/gluu-server-ext-3.1.2_1-2~Db8+jessie_all.deb)|
+|Debian8||[3.1.2](https://repo.gluu.org/debian/pool/main/testing/gluu-server-ext-3.1.2_1-4~Db8+jessie_all.deb)|
 |Ubuntu14.04||[3.1.2](https://repo.gluu.org/ubuntu/pool/main/trusty-devel/gluu-server-ext-3.1.2_1-21~Ub14.04+trusty_all.deb)|
-|CentOS6||[3.1.2](https://repo.gluu.org/centos/testing/gluu-server-ext-3.1.2-1-12.centos6.noarch.rpm)|
+|CentOS6||[3.1.2](https://repo.gluu.org/centos/testing/gluu-server-ext-3.1.2-1-2.centos6.noarch.rpm)|
