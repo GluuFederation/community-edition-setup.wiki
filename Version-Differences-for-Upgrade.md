@@ -22,3 +22,4 @@
 9. Copy file `oxauth_web_resources.xml` from `/install/community-edition-setup/output/jetty` to `/opt/gluu/jetty/oxauth/webapps`
 10. Copy file `identity_web_resources.xml` from `/install/community-edition-setup/output/jetty` to `/opt/gluu/jetty/identity/webapps`
 11. Backup/update war files.
+12. Make sure `ce.gluu.info` is replaced with proper hostname of idp. See [3fec650](https://github.com/GluuFederation/community-edition-setup/commit/3fec650a062612f1a39593dbfd7b6b4cb0f95616)
