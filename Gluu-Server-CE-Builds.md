@@ -28,7 +28,7 @@
 |Ubuntu14.04|[3.1.3](https://repo.gluu.org/ubuntu/pool/main/trusty/gluu-server-ext-3.1.3_1-5~trusty+Ub14.04_all.deb)|[3.1.2](https://repo.gluu.org/ubuntu/pool/main/trusty/gluu-server-ext-3.1.2_1-21~Ub14.04+trusty_all.deb)|
 |CentOS6|[3.1.3](https://repo.gluu.org/centos/6/gluu-server-ext-3.1.3-1-4.centos6.noarch.rpm)|[3.1.2](https://repo.gluu.org/centos/6/gluu-server-ext-3.1.2-1-2.centos6.noarch.rpm)|
 
-## Gluu Server Ext Releases
+## Gluu Updater
 
 |OS|3.1.3|
 |--|-----|
