@@ -32,5 +32,5 @@
 
 |OS|3.1.3|
 |--|-----|
-|CentOS6|[3.1.3](https://repo.gluu.org/centos/testing/gluu-updater-3.1.3-1-5.centos6.noarch.rpm)
-|Ubuntu14.04|[3.1.3](https://repo.gluu.org/ubuntu/pool/main/trusty-devel/gluu-updater-3.1.3_1-5~trusty+Ub14.04_all.deb)
+|CentOS6|[3.1.3](https://repo.gluu.org/centos/testing/gluu-updater-3.1.3-1-6.centos6.noarch.rpm)
+|Ubuntu14.04|[3.1.3](https://repo.gluu.org/ubuntu/pool/main/trusty-devel/gluu-updater-3.1.3_1-6~trusty+Ub14.04_all.deb)
