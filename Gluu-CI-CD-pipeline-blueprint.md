@@ -127,3 +127,96 @@ HashiCorp [Terraform](https://www.terraform.io/) enables you to safely and predi
 1. What is the best provisioning tool to use?
 2. How can we modify the **setup.py** command to run automatically without user intervention?
 
+# Implementation
+
+There will be 2 build processes:
+
+    oxTrust: https://github.com/GluuFederation/oxTrust/
+    oxAuth: https://github.com/GluuFederation/oxauth
+
+Jenkins will poll a particular version i.e. https://github.com/GluuFederation/oxauth/tree/version_3.1.5
+
+After a polling interval (i.e. 30 minutes), Jenkins will attempt to use Maven to build and test the image. We will use Docker for the environment deployment here. We should run tests against multiple Docker images, CentOS 6, 7 and Ubuntu 14 and 16 (maybe 18).
+
+SCM (Source Control Management) below will refer to `https://github.com/GluuFederation/oxauth/tree/version_3.1.5`.
+`parallelsAlwaysFailFast()` will force any parallel to fail automatically if there are any issues and not continue the test.
+
+```
+pipeline {
+    options {
+        parallelsAlwaysFailFast()
+    }
+    stages {
+        stage('Build'){
+            agent any
+            steps {
+                checkout scm
+                sh 'mvn build'
+                stash includes: '**/target/*.war', name: 'oxtrust' 
+            }
+        }
+        parallel {
+            stage('Test on Ubuntu') {
+                agent { docker { image 'ubuntu:16' } }
+                steps {
+                    unstash 'oxtrust'
+                    sh 'mvn test'
+                }
+                post {
+                    success {
+                        # Push build artifact to Jenkins image Repo
+                    }
+                }
+            }
+            stage('Test on CentOS') {
+                agent { docker { image 'centos:7' } }
+                steps {
+                    unstash 'oxtrust'
+                    sh 'mvn test'
+                }
+                post {
+                    success {
+                        # Push build artifact to Jenkins image Repo
+                    }
+                }
+            }
+        }
+    }
+}
+
+```
+
+Above is a simple pseudo example of how to automate testing of oxTrust. There would need to be another success action that would tell Jenkins to download the latest artifacts and automatically package it in the corresponding .deb and .rpm. Once given approval to deploy, Jenkins would use Terraform to provision some resources on DO. 
+
+`token.tfvars` on the Terraform/Jenkins dev server (Not pushed to any git repo) will contain the `do_token`.
+
+```
+variable "do_token" {}
+
+# Configure the DigitalOcean Provider
+provider "digitalocean" {
+  token = "${var.do_token}"
+}
+
+variable "do_image" {
+  type = "map"
+  default = {
+    "centos7" = "# DO CentOS 7 image name"
+    "ubuntu16" = "# DO Ubuntu 16 image name"
+    ...
+  }
+}
+
+# Create a web server
+resource "digitalocean_droplet" "Gluu_Jenkins_Test" {
+  name = "Gluu_Jenkins_Test"
+  image = ${var.do_image}
+}
+```
+
+Jenkins would then run `terraform apply -var do_image=centos7` for CentOS tests and a `terraform apply -var do_image=ubuntu16`
+
+
+Once the DO resources are up, Ansible or Chef would be used to configure and install Gluu Server. 
+
+###### More information coming
