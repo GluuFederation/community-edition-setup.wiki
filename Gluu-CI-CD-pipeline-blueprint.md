@@ -104,3 +104,26 @@ Our task is to automate the entire process, from the time a developer commits a 
    Cucumber is a tool that supports Behaviour-Driven Development(BDD).
    Cucumber reads executable specifications written in plain text and validates that the software does what those specifications say. The specifications consists of multiple examples, or scenarios. For example:
 
+## [Git](https://git-scm.com/):
+
+   Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+
+## Provisioning tool
+
+### [SaltStack](https://www.saltstack.com/):
+
+    Use event-driven automation to transform complex systems into an organized and intelligent digital infrastructure controlled by a central nervous system that senses, learns, and reacts to important IT events across your environment.
+
+### [Ansible](https://www.ansible.com/):
+
+    Ansible is a universal language, unraveling the mystery of how work gets done. Turn tough tasks into repeatable playbooks. Roll out enterprise-wide protocols with the push of a button. Give your team the tools to automate, solve, and share.
+
+### [Teraform](https://www.terraform.io/):
+
+    HashiCorp Terraform enables you to safely and predictably create, change, and improve infrastructure. It is an open source tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
+
+# Questions
+
+1. What is the best provisioning tool to use?
+2. How can we modified the **setup.py** command to run automatically without user intervention?
+
