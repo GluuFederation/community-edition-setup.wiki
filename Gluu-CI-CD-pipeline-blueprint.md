@@ -118,7 +118,7 @@ Use event-driven automation to transform complex systems into an organized and i
 
 Ansible is a universal language, unraveling the mystery of how work gets done. Turn tough tasks into repeatable playbooks. Roll out enterprise-wide protocols with the push of a button. Give your team the tools to automate, solve, and share.
 
-### [Teraform](https://www.terraform.io/):
+### [Terraform](https://www.terraform.io/):
 
 HashiCorp Terraform enables you to safely and predictably create, change, and improve infrastructure. It is an open source tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
 
