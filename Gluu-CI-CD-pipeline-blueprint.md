@@ -20,9 +20,19 @@ Gluu is a 100% software company and we have to take advantage of philosophy like
 The solution for all problems listed above is what is called a **CI/CD pipeline**.
 CI stands for Continuous Integration and CD stands for Continuous Delivery/Continuous Deployment. You can think of it as a process similar to a software development lifecycle.
 
-**Below is a sample pipeline we can implement:**
+# CI/CD pipeline
+
+## Version control
 
 ![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd.png)
 
+## Build
+
+![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd1.png)
+
+## Unit test
+
+![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd2.png)
 
 # Plan
+
