@@ -74,5 +74,33 @@ This phase can be ignore depending on the project, for transactions applications
 
 ![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd6.png)
 
-# Plan
+# Tools
+Our task is to automate the entire process, from the time a developer commits a changes to the time we get it into production. We will automate the pipeline in order to make the entire software development lifecycle in agile, maintainable and spotless . For this, we will need automation tools.
+ 
+![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd7.png)
+
+## [Jenkins](https://jenkins.io/):
+
+   The leading open source automation server, Jenkins provides hundreds of plugins to support building, deploying and automating any project
+  
+## [Docker](https://www.docker.com):
+   
+   Building and deploying new applications is faster with containers. Docker containers wrap up software and its dependencies into a standardized unit for software development that includes everything it needs to run: code, runtime, system tools and libraries. This guarantees that your application will always run the same and makes collaboration as simple as sharing a container image.
+
+## [Maven](https://maven.apache.org/):
+
+   Apache Maven is a software project management and comprehension tool. Based on the concept of a project object model (POM), Maven can manage a project's build, reporting and documentation from a central piece of information.
+
+## [Junit](https://junit.org/junit5/):
+
+   JUnit 5 is the next generation of JUnit. The goal is to create an up-to-date foundation for developer-side testing on the JVM. This includes focusing on Java 8 and above, as well as enabling many different styles of testing. 
+
+## [Selenium](https://www.seleniumhq.org/):
+    
+   Selenium automates browsers. That's it! What you do with that power is entirely up to you. Primarily, it is for automating web applications for testing purposes, but is certainly not limited to just that. Boring web-based administration tasks can (and should!) be automated as well.
+
+## [Cucumber](https://cucumber.io/):
+
+   Cucumber is a tool that supports Behaviour-Driven Development(BDD).
+   Cucumber reads executable specifications written in plain text and validates that the software does what those specifications say. The specifications consists of multiple examples, or scenarios. For example:
 
