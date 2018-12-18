@@ -30,23 +30,23 @@ CI stands for Continuous Integration and CD stands for Continuous Delivery/Conti
 
 ![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd1.png)
 
-## Unit test
+## Unit testing
 
 ![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd2.png)
 
-## Unit test
+## Deploy to Dev
 
 ![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd3.png)
 
-## Unit test
+## QA
 
 ![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd4.png)
 
-## Unit test
+## Deploy to Prod
 
 ![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd5.png)
 
-## Unit test
+## Monitoring/Validation(performance monitoring for example)
 
 ![Sample](https://github.com/sahiliamsso/gluuQAAutomation/blob/master/samplecicd6.png)
 
