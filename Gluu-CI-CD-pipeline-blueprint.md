@@ -143,40 +143,58 @@ SCM (Source Control Management) below will refer to `https://github.com/GluuFede
 
 ```
 pipeline {
+    agent none
     options {
         parallelsAlwaysFailFast()
+        preserveStashes()
     }
     stages {
         stage('Build'){
-            agent any
+            agent { docker { image 'maven' } }
             steps {
                 checkout scm
-                sh 'mvn build'
-                stash includes: '**/target/*.war', name: 'oxtrust' 
+                sh 'mvn clean compile install findbugs:findbugs javadoc:javadoc site'
+                stash includes: '**/target/*.war', name: 'oxauth' 
             }
         }
-        parallel {
-            stage('Test on Ubuntu') {
-                agent { docker { image 'ubuntu:16' } }
-                steps {
-                    unstash 'oxtrust'
-                    sh 'mvn test'
-                }
-                post {
-                    success {
-                        # Push build artifact to Jenkins image Repo
+        stage('Test in Parallel'){
+            parallel {
+                stage('Unit Tests to Ubuntu') {
+                    agent { docker { image 'maven' } }
+                    steps {
+                        unstash 'oxauth'
+                        sh 'mvn test'
+                    }
+                    post {
+                        success {
+                            // Push build artifact to Jenkins image Repo
+                            sh 'echo Success'
+                            // Create Debian package of latest Gluu Server components
+                            sh 'echo Packaged'
+                            // Use Terraform to provision DO Ubuntu VM's (14,16,18) and Chef to deploy Gluu Server with all components
+                        }
+                        failure {
+                            sh 'echo Failure..'
+                        }
                     }
                 }
-            }
-            stage('Test on CentOS') {
-                agent { docker { image 'centos:7' } }
-                steps {
-                    unstash 'oxtrust'
-                    sh 'mvn test'
-                }
-                post {
-                    success {
-                        # Push build artifact to Jenkins image Repo
+                stage('Unit Tests to CentOS') {
+                    agent { docker { image 'maven' } }
+                    steps {
+                        unstash 'oxauth'
+                        sh 'mvn test'
+                    }
+                    post {
+                        success {
+                            // Push build artifact to Jenkins image Repo
+                            sh 'echo Success'
+                            // Create Debian package of latest Gluu Server components and run QA tests
+                            sh 'echo Packaged'
+                            // Use Terraform to provision DO CentOS VM's (6,7) and Chef to install Gluu Server with all components
+                        }
+                        failure {
+                            sh 'echo Failure..'
+                        }
                     }
                 }
             }
