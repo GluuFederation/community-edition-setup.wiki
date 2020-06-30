@@ -20,28 +20,28 @@ Debian 10:
 1. apt-get install gluu-server
 
 Centos7:
-1. 1- wget https://repo.gluu.org/centos/Gluu-centos7-testing.repo -O /etc/yum.repos.d/Gluu.repo
+1. 1- wget https://repo.gluu.org/centos/Gluu-centos-7-testing.repo -O /etc/yum.repos.d/Gluu.repo
 1. 2- wget https://repo.gluu.org/centos/RPM-GPG-KEY-GLUU -O /etc/pki/rpm-gpg/RPM-GPG-KEY-GLUU
 1. 3- rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-GLUU
 1. 4- yum clean all
 1. 5- yum install gluu-server
 
 Centos8:
-1. wget https://repo.gluu.org/centos/Gluu-centos8-testing.repo -O /etc/yum.repos.d/Gluu.repo
+1. wget https://repo.gluu.org/centos/Gluu-centos-8-testing.repo -O /etc/yum.repos.d/Gluu.repo
 1. wget https://repo.gluu.org/centos/RPM-GPG-KEY-GLUU -O /etc/pki/rpm-gpg/RPM-GPG-KEY-GLUU
 1. rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-GLUU
 1. yum clean all
 1. yum install gluu-server
 
 RHEL7:
-1. wget https://repo.gluu.org/rhel/Gluu-rhel7-testing.repo -O /etc/yum.repos.d/Gluu.repo
+1. wget https://repo.gluu.org/rhel/Gluu-rhel-7-testing.repo -O /etc/yum.repos.d/Gluu.repo
 1. wget https://repo.gluu.org/rhel/RPM-GPG-KEY-GLUU -O /etc/pki/rpm-gpg/RPM-GPG-KEY-GLUU
 1. rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-GLUU
 1. yum clean all
 1. yum install gluu-server
 
 RHEL8:
-1. wget https://repo.gluu.org/rhel/Gluu-rhel8-testing.repo -O /etc/yum.repos.d/Gluu.repo
+1. wget https://repo.gluu.org/rhel/Gluu-rhel-8-testing.repo -O /etc/yum.repos.d/Gluu.repo
 1. wget https://repo.gluu.org/rhel/RPM-GPG-KEY-GLUU -O /etc/pki/rpm-gpg/RPM-GPG-KEY-GLUU
 1. rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-GLUU
 1. yum clean all
