@@ -8,6 +8,8 @@ I applied the below configs to oxauth and oxtrust only. I tested the following a
 - Change oxauth log level via LDAP and verify proper log statements appeared
 - Enable and disable cust scrips via LDAP and verify proper log statements appeared
 
+Installation made using `gluu_install.py --jetty-version 10.0.6`
+
 ## Java apps XML descriptors
 
 Examples given for `oxauth`. Other apps should do the same:
