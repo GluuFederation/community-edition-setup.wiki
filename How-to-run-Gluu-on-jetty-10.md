@@ -16,7 +16,7 @@ Examples given for `oxauth`. Other apps should do the same:
 
 Change DTD declaration to:
 
-<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "https://www.eclipse.org/jetty/configure_10_0.dtd">
+`<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "https://www.eclipse.org/jetty/configure_10_0.dtd">`
 
 ### `webapps/oxauth_web_resources.xml`
 
@@ -85,6 +85,6 @@ Use:
 
 Apparently there is no single `start.ini` file anymore. There are per-module `ini` files inside `$JETTY_BASE/start.d` directory
 
-I just added `jetty.httpConfig.sendServerVersion=false` at the bottom of `http.ini`
+I just added `jetty.httpConfig.sendServerVersion=false` at the bottom of `http.ini`. Response headers show the Apache (not Jetty) version.
 
 
