@@ -8,31 +8,35 @@ I applied the below configs to oxauth and oxtrust only. I tested the following a
 - Change oxauth log level via LDAP and verify proper log statements appeared
 - Enable and disable cust scrips via LDAP and verify proper log statements appeared
 
-Installation made using `gluu_install.py --jetty-version 10.0.6`
+**Notes**:
 
-## Java apps XML descriptors
-
-Examples given for `oxauth`. Other apps should do the same:
-
-### `webapps/oxauth.xml`
-
-Change DTD declaration to:
-
-`<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "https://www.eclipse.org/jetty/configure_10_0.dtd">`
-
-### `webapps/oxauth_web_resources.xml`
-
-- Update DTD as above
+- Installation made using `gluu_install.py --jetty-version 10.0.6`
+- Examples given for `oxauth`. Other apps should do the same
 
 ### `oxauth.war#WEB-INF/jetty-env.xml`
 
-- Update DTD as above
+- Change DTD declaration to: `<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "https://www.eclipse.org/jetty/configure_10_0.dtd">`
 
 - Change `<Ref id="webAppCtx" />` with `<Ref refid="webAppCtx" />`
 
-### `oxauth.war#WEB-INF/jetty-web.xml`
+### `oxauth.war#WEB-INF/jetty-web.xml` 
 
-Use:
+- Remove this file
+
+### (Optional) `webapps/oxauth.xml` and `webapps/oxauth_web_resources.xml`
+
+- Update DTD as above
+
+## Jetty params
+
+Apparently there is no single `start.ini` file anymore. There are per-module `ini` files inside `$JETTY_BASE/start.d` directory:
+
+- Add line `jetty.httpConfig.sendServerVersion=false` at the bottom of `http.ini`. Response headers will show the Apache (not Jetty) version
+- Add `cdi-decorate` module to jetty base, eg: `java -jar $JETTY_HOME/start.jar --add-to-start=cdi-decorate`
+
+### Alternative to cdi-decorate
+
+If for some reason we don't want to add such module we can use `oxauth.war#WEB-INF/jetty-web.xml` like this:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -83,10 +87,5 @@ Use:
 </Configure>
 ```
 
-## Jetty params
-
-Apparently there is no single `start.ini` file anymore. There are per-module `ini` files inside `$JETTY_BASE/start.d` directory
-
-I just added `jetty.httpConfig.sendServerVersion=false` at the bottom of `http.ini`. Response headers show the Apache (not Jetty) version.
-
+This is an older hack to make internal jetty APIs to visible to make Weld work.
 
