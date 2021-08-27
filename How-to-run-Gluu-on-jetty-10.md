@@ -87,5 +87,5 @@ If for some reason we don't want to add such module we can use `oxauth.war#WEB-I
 </Configure>
 ```
 
-This is an older hack to make internal jetty APIs to visible to make Weld work.
+This is an older hack to make internal jetty APIs visible so Weld can work.
 
